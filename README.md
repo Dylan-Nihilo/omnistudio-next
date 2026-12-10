@@ -8,7 +8,7 @@
 
 把故事、分镜、素材和生成流程，放进同一张创作画布。
 
-<img src="packages/assets/illustrations/heroInk.png" alt="万象点点黑橙水墨创作视觉" width="640" />
+<img src="packages/assets/illustrations/heroInk.webp" alt="万象点点黑橙水墨创作视觉" width="640" />
 
 [开始使用](#开始使用) · [本地开发](#本地开发) · [开发文档](#开发文档) · [问题反馈](https://github.com/Dylan-Nihilo/omnistudio-next/issues)
 

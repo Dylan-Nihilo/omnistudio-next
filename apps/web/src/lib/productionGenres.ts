@@ -330,7 +330,7 @@ const genrePresets: Omit<ProductionGenrePreset, "thumbnail">[] = [
 export const productionGenrePresets: ProductionGenrePreset[] = genrePresets.map(preset => ({
   ...preset,
   imagePrompt: `${preset.imagePrompt}. No text, no watermark, no logo. Apply the independently selected visual style.`,
-  thumbnail: `/genrePresets/${preset.id}.png`,
+  thumbnail: `/genrePresets/${preset.id}.webp`,
 }));
 
 export function findProductionGenre(value: string): ProductionGenrePreset | undefined {

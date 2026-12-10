@@ -10,7 +10,7 @@ import { defineAsyncComponent } from "vue";
 import { uiDialog, uiButton } from "@omnistudio-next/ui";
 import { IconArrowRight } from "@tabler/icons-vue";
 import logoUrl from "@omnistudio-next/assets/omniStudioNextLogo.svg";
-import heroInk from "@omnistudio-next/assets/illustrations/heroInk.png";
+import heroInk from "@omnistudio-next/assets/illustrations/heroInk.webp";
 import updateNotes from "./updateBox.md?raw";
 
 const visible = defineModel<boolean>({ default: false });

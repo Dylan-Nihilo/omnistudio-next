@@ -21,7 +21,7 @@
 <script setup lang="ts">
 import { useId } from "vue";
 import logoUrl from "@omnistudio-next/assets/omniStudioNextLogo.svg";
-import heroInk from "@omnistudio-next/assets/illustrations/heroInk.png";
+import heroInk from "@omnistudio-next/assets/illustrations/heroInk.webp";
 const headingId = useId();
 withDefaults(defineProps<{ title: string; description: string; eyebrow?: string; brandHref?: string }>(), { eyebrow: "创作账户", brandHref: "#/auth" });
 </script>

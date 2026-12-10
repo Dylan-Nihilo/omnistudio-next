@@ -142,6 +142,9 @@ export async function createApp({
   app.use("/mcp", createMcpRouter({ getTools: getMcpTools, authorize: authorizeMcp, subject: request => request.authContext?.user.id ?? "", resources: skillResources }));
   const { createA2aRouter } = await import("@/agent/a2a");
   app.use("/a2a", createA2aRouter());
+  app.get(/^\/(?:app\/)?(?:genrePresets|stylePresets)\/[a-zA-Z0-9]+\.png$/, (request, response) => {
+    response.redirect(302, request.path.replace(/\.png$/, ".webp"));
+  });
   if (landingRoot) {
     app.use("/app", express.static(webRoot));
     app.use(express.static(landingRoot));
